@@ -13,7 +13,7 @@
   </div>
 
    <div align="center">
-     Construye este proyecto paso a paso en el siguiente enlace: <a href="https://www.youtube.com/playlist?list=PLfeo9Djx4U-PVLWCAHAf39APkfcPntS2j" target="_blank"><b>Programacion para el mundo</b></a> con 13 vídeos y +16 horas de contenido, aprende algo nuevo!
+     Disfruta el proyecto y cualquier duda puedes contactarme
     </div>
 </div>
 
