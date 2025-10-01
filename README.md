@@ -169,4 +169,4 @@ export const supabase = createClient<Database>(
 
 ## <a name="links">🔗 Recursos</a>
 
-Imágenes y recursos utilizados en el proyecto [aquí](https://drive.google.com/drive/folders/11R8rcg6Q4riwGgvdXW_SDC5u3NMA-dAM)
+Por si nescecitas Imágenes y recursos utilizados en el proyecto [aquí](https://drive.google.com/drive/folders/11R8rcg6Q4riwGgvdXW_SDC5u3NMA-dAM)
