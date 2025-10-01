@@ -106,7 +106,7 @@ Asegúrate de tener instalado lo siguiente:
 **Clonar el Repositorio**
 
 ```bash
-git clone https://github.com/roberto-aq/Ecommerce-CelularesBaratos/tree/main
+git clone https://github.com/Lonxs69/Ecommerce-CellPhones.git
 
 cd Ecommerce-CelularesBaratos
 ```
