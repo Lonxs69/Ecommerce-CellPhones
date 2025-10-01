@@ -54,17 +54,17 @@
 
 ## 🚨 Lista de Reproducción
 
-Este repositorio contiene el código correspondiente a un tutorial en profundidad disponible en mi canal de YouTube, [**Programación para el Mundo**](https://www.youtube.com/channel/UCsbPkoSiWpG410Tpc4tAOlQ).
+Este repositorio tiene todos los derechos reservados por: [**Junior De Leon F.**].
 
-Si prefieres el aprendizaje visual, este es el recurso perfecto para ti. ¡Sigue este curso para aprender a construir proyectos reales como este paso a paso de una manera amigable para intermedios!
+Si prefieres el aprendizaje visual, este es el recurso perfecto para ti. ¡Sigueme asi te inspiras y ves como construi este proyecto real como este paso a paso de una manera amigable para intermedios!
 
-[Cómo crear un ecommerce con React, Supabase y Typescript desde cero](https://www.youtube.com/playlist?list=PLfeo9Djx4U-PVLWCAHAf39APkfcPntS2jn)
+[Un ecommerce con React, Supabase y Typescript desde cero]
 
 ## <a name="introduction">🤖 Introducción</a>
 
 Construido con React y Supabase, este proyecto es una aplicación de ecommerce completa que permite a los usuarios explorar productos, agregarlos al carrito, realizar compras y gestionar sus pedidos. Es una excelente manera de aprender cómo construir aplicaciones web modernas con tecnologías de vanguardia.
 
-Si estás comenzando y necesitas ayuda o enfrentas algún problema, puedes escribirme a mi [telegram](https://t.me/roberto_anq)
+Si estás comenzando y necesitas ayuda o enfrentas algún problema, puedes escribirme a mi [Instagram](https://t.me/roberto_anq)
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
